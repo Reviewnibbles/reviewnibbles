@@ -1,1 +1,3 @@
 default-review-style: one-per-commit
+completion:
+  script: completion.js
